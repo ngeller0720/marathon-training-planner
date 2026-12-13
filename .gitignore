@@ -1,0 +1,8 @@
+firebase_credentials.json
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.streamlit/secrets.toml

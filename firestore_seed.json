@@ -1,0 +1,135 @@
+{
+    "workout_splits": {
+        "8": {
+            "runner_id": 3,
+            "splits": [
+                {
+                    "duration_secs": 480,
+                    "mile": 1,
+                    "distance": 1,
+                    "heart_rate": 135
+                },
+                {
+                    "duration_secs": 465,
+                    "mile": 2,
+                    "distance": 1,
+                    "heart_rate": 138
+                },
+                {
+                    "duration_secs": 470,
+                    "mile": 3,
+                    "heart rate": 142,
+                    "distance": 1
+                },
+                {
+                    "duration_secs": 475,
+                    "mile": 4,
+                    "distance": 1,
+                    "heart_rate": 145
+                },
+                {
+                    "duration_secs": 470,
+                    "mile": 5,
+                    "distance": 1,
+                    "heart_rate": 147
+                },
+                {
+                    "duration_secs": 90,
+                    "mile": 6,
+                    "distance": 0.2,
+                    "heart_rate": 149
+                }
+            ],
+            "completed_workout_id": 8
+        }
+    },
+    "training_journal": {
+        "10": {
+            "soreness": 2,
+            "runner_id": 3,
+            "notes": "Felt recovered.",
+            "journal_date": "2026-11-19 05:00:00+00:00",
+            "fatigue": 2,
+            "sleep_hours": 8.5,
+            "completed_workout_id": 10
+        },
+        "11": {
+            "soreness": 5,
+            "nutrition": {
+                "carbohydrates_g": 50,
+                "gels": 2,
+                "water": 750
+            },
+            "journal_date": "2026-11-22 05:00:00+00:00",
+            "notes": "Slowed down toward the end.",
+            "fatigue": 6,
+            "runner_id": 3,
+            "completed_workout_id": 11,
+            "sleep_hours": 7.0
+        },
+        "12": {
+            "soreness": 3,
+            "runner_id": 3,
+            "notes": "Comfortable pace throughout.",
+            "journal_date": "2026-11-23 05:00:00+00:00",
+            "fatigue": 3,
+            "sleep_hours": 8.0,
+            "completed_workout_id": 12
+        },
+        "14": {
+            "soreness": 9,
+            "journal_date": "2026-11-17 05:00:00+00:00",
+            "notes": "Legs felt extremely heavy.",
+            "fatigue": 9,
+            "runner_id": 4,
+            "completed_workout_id": 14,
+            "soreness_location": "Quads",
+            "sleep_hours": 5.5
+        },
+        "53": {
+            "soreness": 3,
+            "completed_workout_id": 53,
+            "sleep_hours": 8.0,
+            "journal_date": "2026-12-13 03:37:00.773406+00:00",
+            "fatigue": 7,
+            "notes": "BURGER KURGER MEISTER POOP",
+            "runner_id": 1
+        },
+        "55": {
+            "soreness": 7,
+            "completed_workout_id": 55,
+            "notes": "grung",
+            "sleep_hours": 8.0,
+            "fatigue": 6,
+            "journal_date": "2026-12-13 04:12:52.745942+00:00",
+            "runner_id": 3
+        },
+        "8": {
+            "soreness": 2,
+            "journal_date": "2026-11-16 05:00:00+00:00",
+            "notes": "Felt comfortable throughout the run.",
+            "fatigue": 3,
+            "runner_id": 3,
+            "completed_workout_id": 8,
+            "sleep_hours": 7.5,
+            "Weather": {
+                "humidity": 65,
+                "conditions": "Clear",
+                "temperature_f": 58
+            }
+        },
+        "9": {
+            "soreness": 6,
+            "muscle_soreness": {
+                "calves": 4,
+                "quads": 6
+            },
+            "journal_date": "2026-11-17 05:00:00+00:00",
+            "notes": "Struggled during final intervals.",
+            "fatigue": 8,
+            "runner_id": 3,
+            "completed_workout_id": 9,
+            "sleep_hours": 6.5
+        }
+    }
+}
